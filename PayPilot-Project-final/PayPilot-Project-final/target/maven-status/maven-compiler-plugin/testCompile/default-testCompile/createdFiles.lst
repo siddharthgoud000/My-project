@@ -1,0 +1,11 @@
+com\paypilot\service\ScheduledPaymentServiceTest.class
+com\paypilot\service\EmailServiceTest.class
+com\paypilot\service\CaptchaServiceTest.class
+com\paypilot\service\AuthTokenServiceTest.class
+com\paypilot\service\RegistrationOtpServiceTest.class
+com\paypilot\service\ReminderSettingServiceTest.class
+com\paypilot\service\UserServiceTest.class
+com\paypilot\service\ForgetPasswordServiceTest.class
+com\paypilot\PaypilotApplicationTest.class
+com\paypilot\service\PaymentServiceTest.class
+com\paypilot\service\BillServiceTest.class
